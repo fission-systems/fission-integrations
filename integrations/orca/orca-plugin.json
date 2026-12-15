@@ -1,0 +1,31 @@
+{
+  "$schema": "https://orca.dev/schemas/orca-plugin.schema.json",
+  "manifestVersion": 2,
+  "id": "fission",
+  "name": "Fission",
+  "version": "1.2.0",
+  "execution": "declarative",
+  "description": "Gives the agents Orca launches Fission's MCP server (fission_cli mcp): decompile, disassemble, xrefs, strings and emulator-checked calls on ELF, PE and Mach-O. Needs fission_cli on PATH.",
+  "author": {
+    "name": "Fission Systems",
+    "url": "https://github.com/fission-systems"
+  },
+  "repository": "https://github.com/fission-systems/orca-fission",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/fission-systems/Fission",
+  "icon": "icon.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "fission",
+        "command": "fission_cli",
+        "args": [
+          "mcp"
+        ]
+      }
+    ]
+  }
+}

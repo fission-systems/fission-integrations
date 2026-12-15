@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fission": {
+      "command": "fission_cli",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
