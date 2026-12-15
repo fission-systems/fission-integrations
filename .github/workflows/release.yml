@@ -54,7 +54,7 @@ jobs:
   release:
     name: Release
     # First-party: the check tracks Fission main.
-    uses: fission-systems/Fission/.github/workflows/release-identity.yml@ci/release-identity # zizmor: ignore[unpinned-uses]
+    uses: fission-systems/Fission/.github/workflows/release-identity.yml@main # zizmor: ignore[unpinned-uses]
     with:
       tag: ${{ inputs.tag }}
       sha: ${{ inputs.sha }}
