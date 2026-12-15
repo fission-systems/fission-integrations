@@ -12,7 +12,7 @@ Adapters that let other tools drive [Fission](https://github.com/fission-systems
 
 ## One release, one version
 
-`FISSION_VERSION` names the Fission release every integration is checked against. Plugin versions follow it, and each copy of the skill is the output of that release's `fission_cli skill`, byte for byte. When Fission publishes a release, its release pipeline dispatches `.github/workflows/release.yml` here: it installs that release, runs `scripts/sync.py`, runs the tests on Linux, macOS and Windows, and commits the result (and publishes the Orca plugin). Nothing here is edited by hand that the CLI already defines.
+`FISSION_VERSION` names the Fission release every integration is checked against. Plugin versions follow it, and each copy of the skill is the output of that release's `fission_cli skill`, byte for byte. When Fission publishes a release, its release pipeline dispatches `.github/workflows/release.yml` here: it installs that release, runs `scripts/sync.py`, runs the tests on Linux, macOS and Windows, and commits the result (`fission-systems/orca-fission` then mirrors `integrations/orca` and tags it). Nothing here is edited by hand that the CLI already defines.
 
 ```bash
 scripts/sync.py --check                   # does everything match FISSION_VERSION's fission_cli?
