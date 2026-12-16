@@ -105,11 +105,11 @@ class FindCli(unittest.TestCase):
         self.assertIsNone(fission.find_cli(exe + ".missing", self.tmp.name, False))
 
     def test_path_search_uses_the_platform_name(self):
-        posix = self.make_exe("fission_cli")
-        self.assertEqual(fission.find_cli("", self.tmp.name, False), posix)
-        if os.name == "nt":
-            win = self.make_exe("fission_cli.exe")
-            self.assertEqual(fission.find_cli("", self.tmp.name, True), win)
+        # Windows finds executables by PATHEXT, so each host checks its own name.
+        windows = os.name == "nt"
+        exe = self.make_exe("fission_cli.exe" if windows else "fission_cli")
+        found = fission.find_cli("", self.tmp.name, windows)
+        self.assertEqual(os.path.normcase(found or ""), os.path.normcase(exe))
 
 
 class ReadOutput(unittest.TestCase):
