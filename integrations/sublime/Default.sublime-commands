@@ -1,0 +1,15 @@
+[
+	{ "caption": "Fission: Open Binary…", "command": "fission_open_binary" },
+	{ "caption": "Fission: Decompile Function", "command": "fission_decompile_function" },
+	{ "caption": "Fission: Disassemble Function", "command": "fission_disassemble_function" },
+	{ "caption": "Fission: Binary Info", "command": "fission_binary_info" },
+	{ "caption": "Fission: Strings", "command": "fission_strings" },
+	{
+		"caption": "Preferences: Fission Settings",
+		"command": "edit_settings",
+		"args": {
+			"base_file": "${packages}/Fission/Fission.sublime-settings",
+			"default": "// Fission settings: see the left pane for every key.\n{\n\t$0\n}\n"
+		}
+	},
+]
