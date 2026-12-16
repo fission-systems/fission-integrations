@@ -1,0 +1,11 @@
+{
+	// Full path to fission_cli. Leave empty to search PATH, then the usual
+	// install directories (Homebrew, ~/.local/bin, mise shims, Scoop shims).
+	"fission_cli": "",
+
+	// Seconds before a fission_cli call is stopped.
+	"timeout": 120,
+
+	// Shortest string Fission: Strings lists.
+	"strings_min_len": 6,
+}

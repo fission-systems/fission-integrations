@@ -9,6 +9,7 @@ Adapters that let other tools drive [Fission](https://github.com/fission-systems
 | Cursor | [`integrations/cursor`](integrations/cursor) | Add this repository as a plugin marketplace (`.cursor-plugin/marketplace.json`) |
 | OpenCode | [`integrations/opencode`](integrations/opencode) | Copy `opencode.json`'s `mcp` entry and `skills/` into your project (see its README) |
 | Orca | [`integrations/orca`](integrations/orca) | Orca → Plugins: `fission-systems/orca-fission` (published from this folder) |
+| Sublime Text | [`integrations/sublime`](integrations/sublime) | Package Control: `Fission` (published from this folder through `fission-systems/sublime-fission`); decompiles in the editor, no MCP |
 
 ## One release, one version
 
