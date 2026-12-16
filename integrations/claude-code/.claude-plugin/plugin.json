@@ -17,8 +17,5 @@
     "pe",
     "mach-o",
     "mcp"
-  ],
-  "network": {
-    "hosts": []
-  }
+  ]
 }
